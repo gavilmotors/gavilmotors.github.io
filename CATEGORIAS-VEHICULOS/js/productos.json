@@ -71,6 +71,20 @@
         "urlDestino": "./vehiculos individuales/PDF 4549/PDF 4549.html"
     },
 
+    {
+          "id": "chevrolet",
+        "titulo": "CHEVROLET CRUZE 2015",
+        "imagen": "./img/chevrolet/CRUZE 2015.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":9900,
+        "descripcion":"AC 1.8 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCO 4800/PCO 4800.html"
+    },
+
      {
         "id": "chevrolet",
         "titulo": "CHEVROLET SPARK LIFE",
