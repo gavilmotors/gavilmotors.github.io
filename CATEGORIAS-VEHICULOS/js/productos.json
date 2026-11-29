@@ -1,5 +1,61 @@
 [
 
+    {
+          "id": "chevrolet",
+        "titulo": "CHEVROLET AVEO FAMILY 2017",
+        "imagen": "./img/chevrolet/FAMILY 2017.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":9900,
+        "descripcion":"STD 1.5 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCT 8478/PCT 8478.html"
+    },
+
+    {
+          "id": "chery",
+        "titulo": "SWM G01 2023",
+        "imagen": "./img/chery/SWM 2023.jpeg",
+        "categoria": {
+            "nombre": "Chery",
+            "id": "chery"
+        },
+        "precio":13900,
+        "descripcion":"AC 1.5 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDY 1688/PDY 1688.html"
+    },
+
+    {
+          "id": "chevrolet",
+        "titulo": "CHEVROLET ZAFIRA 2002",
+        "imagen": "./img/chevrolet/ZAFIRA 2002.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":3900,
+        "descripcion":"ZAFIRA TM 5V",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/PPA 6909/PPA 6909.html"
+    },
+
+    {
+          "id": "chevrolet",
+        "titulo": "CHEVROLET CORSA 2003",
+        "imagen": "./img/chevrolet/CORSA 2003.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":6500,
+        "descripcion":"EVOLUTION 5P 1.8 A/C",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/LCC 0432/LCC 0432.html"
+    },
+
     
       {
           "id": "chevrolet",
@@ -127,19 +183,7 @@
         "urlDestino": "./vehiculos individuales/GSW 8265/GSW 8265.html"
     },
 
-    {
-        "id": "chery",
-        "titulo": "CHERY TIGGO2 2022",
-        "imagen": "./img/chery/TIGGO2 2022.jpeg",
-        "categoria": {
-            "nombre": "chery",
-            "id": "chery"
-        },
-        "precio":10900,
-        "descripcion":"AC 1.5 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PDS 2133/PDS 2133.html"
-    },
+    
 
     {
         "id": "kia",
@@ -157,19 +201,7 @@
 
     
 
-    {
-        "id": "Hyundai",
-        "titulo": "HYUNDAI GETZ 2009",
-        "imagen": "./img/hyundai/GETZ 2009 1.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "hyundai"
-        },
-        "precio":7500,
-        "descripcion":"5P 1.6 AC",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PBL 8453/PBL 8453.html"
-    },
+    
 
     {
         "id": "Hyundai",
@@ -275,19 +307,7 @@
         "urlDestino": "./vehiculos individuales/PDD 7600/PDD 7600.html"
     },
 
-    {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET LUV D-MAX 2011",
-        "imagen": "./img/chevrolet/DMAX 2011.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "Chevrolet"
-        },
-        "precio":12900,
-        "descripcion":" 3.0L DIESEL CD TM 4X2 ACTIVA",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PBR 6500/PBR 6500.html"
-    },
+    
 
     
 
@@ -331,7 +351,7 @@
         },
         "precio":12990,
         "descripcion":"STD 2.0 5P 4X2 TM",
-        "ubicacion": "Otavalo",
+        "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PCN 3502/PCN 3502.html"
     },
 
@@ -479,19 +499,7 @@
     },
 
 
-{
-        "id": "Fiat",
-        "titulo": "FIAT UNO S 1988",
-        "imagen": "./img/fiat/FIAT 1988.jpeg",
-        "categoria": {
-            "nombre": "fiat",
-            "id": "Fiat"
-        },
-        "precio":2900,
-        "descripcion":"1.1 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GEG 0995/GEG 0995.html"
-    }, 
+
 
    
 
@@ -526,6 +534,63 @@
         "descripcion":"DUSTER 2.0",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBH 9875/PBH 9875.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET LUV D-MAX 2011",
+        "imagen": "./img/chevrolet/DMAX 2011.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":12900,
+        "descripcion":" 3.0L DIESEL CD TM 4X2 ACTIVA",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PBR 6500/PBR 6500.html"
+    },
+
+    {
+        "id": "Fiat",
+        "titulo": "FIAT UNO S 1988",
+        "imagen": "./img/fiat/FIAT 1988.jpeg",
+        "categoria": {
+            "nombre": "fiat",
+            "id": "Fiat"
+        },
+        "precio":2900,
+        "descripcion":"1.1 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GEG 0995/GEG 0995.html"
+    }, 
+
+
+    {
+        "id": "Hyundai",
+        "titulo": "HYUNDAI GETZ 2009",
+        "imagen": "./img/hyundai/GETZ 2009 1.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "hyundai"
+        },
+        "precio":7500,
+        "descripcion":"5P 1.6 AC",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PBL 8453/PBL 8453.html"
+    },
+
+    {
+        "id": "chery",
+        "titulo": "CHERY TIGGO2 2022",
+        "imagen": "./img/chery/TIGGO2 2022.jpeg",
+        "categoria": {
+            "nombre": "chery",
+            "id": "chery"
+        },
+        "precio":10900,
+        "descripcion":"AC 1.5 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDS 2133/PDS 2133.html"
     },
 
     {
