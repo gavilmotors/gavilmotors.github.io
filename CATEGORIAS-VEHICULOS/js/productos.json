@@ -13,7 +13,7 @@
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/TBF 5664/TBF 5664.html"
     },
-    
+
     {
           "id": "hyundai",
         "titulo": "HYUNDAI TUCSON IX 2013",
@@ -44,7 +44,7 @@
 
     {
           "id": "chery",
-        "titulo": "SWM G01 2023",
+        "titulo": "SWM G01 2023.",
         "imagen": "./img/chery/SWM 2023.jpeg",
         "categoria": {
             "nombre": "Chery",
