@@ -1,5 +1,33 @@
 [
 
+     {
+        "id": "renault",
+        "titulo": "RENAULT LOGAN 2016",
+        "imagen": "./img/renault/LOGAN 2016.jpeg",
+        "categoria": {
+            "nombre": "renault",
+            "id": "renault"
+        },
+        "precio":8900,
+        "descripcion":"DYNAMIQUE 16V AC 1.6 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/TBF 5664/TBF 5664.html"
+    },
+    
+    {
+          "id": "hyundai",
+        "titulo": "HYUNDAI TUCSON IX 2013",
+        "imagen": "./img/hyundai/TUCSON 2013.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "Hyundai"
+        },
+        "precio":14900,
+        "descripcion":"2.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCF 4551/PCF 4551.html"
+    },
+
     {
           "id": "chevrolet",
         "titulo": "CHEVROLET AVEO FAMILY 2017",
@@ -416,30 +444,6 @@
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
     },
-
-    
-
-
-    
-
-    
-
-    {
-        "id": "renault",
-        "titulo": "RENAULT LOGAN 2016",
-        "imagen": "./img/renault/LOGAN 2016.jpeg",
-        "categoria": {
-            "nombre": "renault",
-            "id": "renault"
-        },
-        "precio":8900,
-        "descripcion":"DYNAMIQUE 16V AC 1.6 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/TBF 5664/TBF 5664.html"
-    },
-
-    
-
  
     {
         "id": "Mitsubishi",
