@@ -1,6 +1,20 @@
 [
 
     {
+        "id": "hyundai",
+        "titulo": "HYUNDAI EXCEL 1994",
+        "imagen": "./img/hyundai/EXCEL 1994.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "hyundai"
+        },
+        "precio":2900,
+        "descripcion":"1.5 TM LS",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PPS 0572/PPS 0572.html"
+    },
+
+    {
         "id": "chevrolet",
         "titulo": "CHEVROLET SPARK 2014",
         "imagen": "./img/chevrolet/SPARK 20144.jpeg",
