@@ -1,5 +1,75 @@
 [
 
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET SPARK 2014",
+        "imagen": "./img/chevrolet/SPARK 20144.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":6900,
+        "descripcion":"AC 1.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GSL 3891/GSL 3891.html"
+    },
+
+    {
+        "id": "hyundai",
+        "titulo": "HYUNDAI i10 2013",
+        "imagen": "./img/hyundai/I10 20133.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":7900,
+        "descripcion":"STD TM 1.1. 5P 4X2",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCE 2534/PCE 2534.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET CHEVITAXI",
+        "imagen": "./img/chevrolet/CHEVITAXI 2008.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":6900,
+        "descripcion":"1.6 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/CAH 0051/CAH 0051.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET CAPTIVA 2008",
+        "imagen": "./img/chevrolet/CAPTIVA 2008.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":6500,
+        "descripcion":"3.2L AWD AT",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/PBA 9112/PBA 9112.html"
+    },
+
+    {
+        "id": "kia",
+        "titulo": "KIA SOLUTO 2025",
+        "imagen": "./img/kia/SOLUTO 2025.jpeg",
+        "categoria": {
+            "nombre": "KIA",
+            "id": "KIA"
+        },
+        "precio":14900,
+        "descripcion":" LX AC 1.4 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
+    },
+
      {
         "id": "renault",
         "titulo": "RENAULT LOGAN 2016",
@@ -15,6 +85,20 @@
     },
 
     {
+        "id": "suzuki",
+        "titulo": "SUZUKI GRAND VITARA 2015",
+        "imagen": "./img/suzuki/VITARA 2015.jpeg",
+        "categoria": {
+            "nombre": "suzuki",
+            "id": "suzuki"
+        },
+        "precio":10900,
+        "descripcion":"SZ NEXT AC 2.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GSQ 5196/GSQ 5196.html"
+    },
+
+    {
           "id": "hyundai",
         "titulo": "HYUNDAI TUCSON IX 2013",
         "imagen": "./img/hyundai/TUCSON 2013.jpeg",
@@ -27,6 +111,20 @@
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PCF 4551/PCF 4551.html"
     },
+
+    {
+        "id": "mazda",
+        "titulo": "MAZDA BT50 2008",
+        "imagen": "./img/mazda/BT50 2008.jpeg",
+        "categoria": {
+            "nombre": "MAZDA",
+            "id": "mazda"
+        },
+        "precio":11500,
+        "descripcion":" 2.6 CD ACTION 4X4",
+         "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/HCM 0347/HCM 0347.html"
+    }, 
 
     {
           "id": "chevrolet",
@@ -85,19 +183,7 @@
     },
 
     
-      {
-          "id": "chevrolet",
-        "titulo": "CHEVROLET SAIL 2019",
-        "imagen": "./img/chevrolet/SAIL 20199.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":10900,
-        "descripcion":"LTZ AC 1.4 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PDF 4549/PDF 4549.html"
-    },
+      
 
     {
           "id": "chevrolet",
@@ -113,19 +199,7 @@
         "urlDestino": "./vehiculos individuales/PCO 4800/PCO 4800.html"
     },
 
-     {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET SPARK LIFE",
-        "imagen": "./img/chevrolet/SPARK 2018.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":8900,
-        "descripcion":"STD 1.0 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCZ 7190/PCZ 7190.html"
-    },
+    
 
     {
         "id": "chery",
@@ -169,19 +243,7 @@
         "urlDestino": "./vehiculos individuales/PZW 0122/PZW 0122.html"
     },
 
-    {
-        "id": "dongfeng",
-        "titulo": "DONGFENG GLORY 2022",
-        "imagen": "./img/chery/DFSK 2022.jpeg",
-        "categoria": {
-            "nombre": "dongfeng",
-            "id": "dongfeng"
-        },
-        "precio":11900,
-        "descripcion":"AC 1.5 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/IBF 1104/IBF 1104.html"
-    },
+    
 
     {
         "id": "Great wall",
@@ -241,26 +303,6 @@
         "urlDestino": "./vehiculos individuales/PCY 7698/PCY 7698.html"
     },
 
-    
-
-    
-
-    {
-        "id": "Hyundai",
-        "titulo": "HYUNDAI ACCENT 2004",
-        "imagen": "./img/hyundai/ACCENT 2004.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "hyundai"
-        },
-        "precio":4900,
-        "descripcion":"VERNA FL 4DR 1.6 A/C",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/LCA 0492/LCA 0492.html"
-    },
-
-
-
     {
         "id": "chevrolet",
         "titulo": "AVEO EMOTION 2016",
@@ -276,19 +318,7 @@
     },
 
     
-    {
-        "id": "suzuki",
-        "titulo": "SUZUKI GRAND VITARA 2015",
-        "imagen": "./img/suzuki/VITARA 2015.jpeg",
-        "categoria": {
-            "nombre": "suzuki",
-            "id": "suzuki"
-        },
-        "precio":10900,
-        "descripcion":"SZ NEXT AC 2.0 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GSQ 5196/GSQ 5196.html"
-    },
+    
 
     
 
@@ -382,24 +412,6 @@
     }, 
 
 
-    
-    {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET GRAND VITARA 2015",
-        "imagen": "./img/chevrolet/VITARA 2015.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":12990,
-        "descripcion":"STD 2.0 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCN 3502/PCN 3502.html"
-    },
-
-    
-
-    
 
 {
         "id": "chevrolet",
@@ -415,35 +427,11 @@
         "urlDestino": "./vehiculos individuales/GSU 2578/GSU 2578.html"
     },
 
-   {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET SPARK 2016",
-        "imagen": "./img/chevrolet/SPARK 2016.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "Chevrolet"
-        },
-        "precio":7900,
-        "descripcion":" LIFE 1.0 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCS 5677/PCS 5677.html"
-    },
+   
 
     
 
-{
-        "id": "kia",
-        "titulo": "KIA SOLUTO 2025",
-        "imagen": "./img/kia/SOLUTO 2025.jpeg",
-        "categoria": {
-            "nombre": "KIA",
-            "id": "KIA"
-        },
-        "precio":14900,
-        "descripcion":" LX AC 1.4 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
-    },
+
  
     {
         "id": "Mitsubishi",
@@ -460,19 +448,7 @@
     },
 
 
-    {
-        "id": "mazda",
-        "titulo": "MAZDA BT50 2008",
-        "imagen": "./img/mazda/BT50 2008.jpeg",
-        "categoria": {
-            "nombre": "MAZDA",
-            "id": "mazda"
-        },
-        "precio":11500,
-        "descripcion":" 2.6 CD ACTION 4X4",
-         "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/HCM 0347/HCM 0347.html"
-    }, 
+    
 
     {
         "id": "nissan",
@@ -488,19 +464,7 @@
         "urlDestino": "./vehiculos individuales/PYR 0711/PYR 0711.html"
     },
 
-     {
-        "id": "nissan",
-        "titulo": "NISSAN URBAN 2011",
-        "imagen": "./img/nissan/URBAN 20111.jpeg",
-        "categoria": {
-            "nombre": "nissan",
-            "id": "nissan"
-        },
-        "precio":8500,
-        "descripcion":"DIESEL 3.0",
-        "ubicacion": "Otavalo",
-        "urlDestino": "./vehiculos individuales/PBQ 3651/PBQ 3651.html"
-    },
+     
 
     {
         "id": "kia",
@@ -552,6 +516,107 @@
         "descripcion":"DUSTER 2.0",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBH 9875/PBH 9875.html"
+    },
+
+    {
+        "id": "nissan",
+        "titulo": "NISSAN URBAN 2011",
+        "imagen": "./img/nissan/URBAN 20111.jpeg",
+        "categoria": {
+            "nombre": "nissan",
+            "id": "nissan"
+        },
+        "precio":8500,
+        "descripcion":"DIESEL 3.0",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/PBQ 3651/PBQ 3651.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET GRAND VITARA 2015",
+        "imagen": "./img/chevrolet/VITARA 2015.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":12990,
+        "descripcion":"STD 2.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCN 3502/PCN 3502.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET SPARK 2016",
+        "imagen": "./img/chevrolet/SPARK 2016.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":7900,
+        "descripcion":" LIFE 1.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCS 5677/PCS 5677.html"
+    },
+
+    
+
+    {
+        "id": "Hyundai",
+        "titulo": "HYUNDAI ACCENT 2004",
+        "imagen": "./img/hyundai/ACCENT 2004.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "hyundai"
+        },
+        "precio":4900,
+        "descripcion":"VERNA FL 4DR 1.6 A/C",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/LCA 0492/LCA 0492.html"
+    },
+
+
+    {
+        "id": "dongfeng",
+        "titulo": "DONGFENG GLORY 2022",
+        "imagen": "./img/chery/DFSK 2022.jpeg",
+        "categoria": {
+            "nombre": "dongfeng",
+            "id": "dongfeng"
+        },
+        "precio":11900,
+        "descripcion":"AC 1.5 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/IBF 1104/IBF 1104.html"
+    },
+
+     {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET SPARK LIFE",
+        "imagen": "./img/chevrolet/SPARK 2018.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":8900,
+        "descripcion":"STD 1.0 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCZ 7190/PCZ 7190.html"
+    },
+
+    {
+          "id": "chevrolet",
+        "titulo": "CHEVROLET SAIL 2019",
+        "imagen": "./img/chevrolet/SAIL 20199.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":10900,
+        "descripcion":"LTZ AC 1.4 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDF 4549/PDF 4549.html"
     },
 
     {
