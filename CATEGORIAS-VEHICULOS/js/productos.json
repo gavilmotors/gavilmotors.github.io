@@ -1,6 +1,20 @@
 [
 
     {
+        "id": "dongfeng",
+        "titulo": "DONGFENG RICH6 2026",
+        "imagen": "./img/chery/rich6 2026.jpeg",
+        "categoria": {
+            "nombre": "dongfeng",
+            "id": "dongfeng"
+        },
+        "precio":20900,
+        "descripcion":"AC 2.5 CD 4X4 TM DIESEL",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PFQ 3628/PFQ 3628.html"
+    },
+
+    {
         "id": "chevrolet",
         "titulo": "CHEVROLET DMAX 2019",
         "imagen": "./img/chevrolet/DMAX 2019.jpeg",
@@ -12,6 +26,20 @@
         "descripcion":"CRDI 3.0 CD 4X4 TM DIESEL",
         "ubicacion": "Otavalo",
         "urlDestino": "./vehiculos individuales/PDH 6959/PDH 6959.html"
+    },
+
+    {
+        "id": "kia",
+        "titulo": "KIA SOLUTO 2025",
+        "imagen": "./img/kia/SOLUTO 2025.jpeg",
+        "categoria": {
+            "nombre": "KIA",
+            "id": "KIA"
+        },
+        "precio":14900,
+        "descripcion":" LX AC 1.4 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
     },
 
     {
@@ -112,19 +140,7 @@
         "urlDestino": "./vehiculos individuales/PBA 9112/PBA 9112.html"
     },
 
-    {
-        "id": "kia",
-        "titulo": "KIA SOLUTO 2025",
-        "imagen": "./img/kia/SOLUTO 2025.jpeg",
-        "categoria": {
-            "nombre": "KIA",
-            "id": "KIA"
-        },
-        "precio":14900,
-        "descripcion":" LX AC 1.4 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
-    },
+    
 
      {
         "id": "renault",
