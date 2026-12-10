@@ -65,7 +65,7 @@
             "id": "chevrolet"
         },
         "precio":6900,
-        "descripcion":"AC 1.0 5P 4X2 TM",
+        "descripcion":"AC 1.0 5P 4X2 TM.",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/GSL 3891/GSL 3891.html"
     },
