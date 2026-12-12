@@ -29,6 +29,34 @@
     },
 
     {
+        "id": "hyundai",
+        "titulo": "HYUNDAI GETZ 2010",
+        "imagen": "./img/hyundai/GETZ 2010.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "Hyundai"
+        },
+        "precio":6900,
+        "descripcion":"5P 1.4",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/TBA 7331/TBA 7331.html"
+    },
+
+    {
+        "id": "renault",
+        "titulo": "RENAULT LOGAN 2009",
+        "imagen": "./img/renault/LOGAN 2009 H.jpeg",
+        "categoria": {
+            "nombre": "Renault",
+            "id": "Renault"
+        },
+        "precio":5900,
+        "descripcion":"1.6 M/T",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/HBZ 0884/HBZ 0884.html"
+    },
+
+    {
         "id": "kia",
         "titulo": "KIA SOLUTO 2025",
         "imagen": "./img/kia/SOLUTO 2025.jpeg",
@@ -40,6 +68,20 @@
         "descripcion":" LX AC 1.4 4P 4X2 TM",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PFB 7387/PFB 7387.html"
+    },
+
+    {
+        "id": "nissan",
+        "titulo": "NISSAN TIIDA 2013",
+        "imagen": "./img/nissan/TIIDA 2013.jpeg",
+        "categoria": {
+            "nombre": "nissan",
+            "id": "nissan"
+        },
+        "precio":7900,
+        "descripcion":"1.6 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCH 9994/PCH 9994.html"
     },
 
     {
@@ -1297,19 +1339,7 @@
         "urlDestino": "./vehiculos individuales/PBL 1153/PBL 1153.html"
     },
     
-    {
-        "id": "nissan",
-        "titulo": "NISSAN TIIDA 2013",
-        "imagen": "./img/nissan/TIIDA 2013.jpeg",
-        "categoria": {
-            "nombre": "nissan",
-            "id": "nissan"
-        },
-        "precio":7500,
-        "descripcion":"1.6 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCH 9994/PCH 9994.html"
-    },
+    
 
     {
         "id": "toyota",
