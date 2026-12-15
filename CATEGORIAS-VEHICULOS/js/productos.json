@@ -1,6 +1,20 @@
 [
 
     {
+        "id": "Chevrolet",
+        "titulo": "CHEVROLET BEAT 2020",
+        "imagen": "./img/chevrolet/BEAT 2020.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":8900,
+        "descripcion":"PREMIER AC 1.2 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GTD 9662/GTD 9662.html"
+    },
+
+    {
         "id": "dongfeng",
         "titulo": "DONGFENG RICH6 2026",
         "imagen": "./img/chery/RICH6 2026.jpeg",
