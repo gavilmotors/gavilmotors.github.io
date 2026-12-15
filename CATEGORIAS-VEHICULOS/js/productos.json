@@ -2,6 +2,20 @@
 
     {
         "id": "Chevrolet",
+        "titulo": "CHEVROLET SAIL 2012",
+        "imagen": "./img/chevrolet/SAIL 20012.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":7900,
+        "descripcion":"4P 1.4L 4X2 TM STD",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PBY 8978/PBY 8978.html"
+    },
+
+    {
+        "id": "Chevrolet",
         "titulo": "CHEVROLET BEAT 2020",
         "imagen": "./img/chevrolet/BEAT 2020.jpeg",
         "categoria": {
@@ -42,19 +56,6 @@
         "urlDestino": "./vehiculos individuales/PDH 6959/PDH 6959.html"
     },
 
-    {
-        "id": "hyundai",
-        "titulo": "HYUNDAI GETZ 2010",
-        "imagen": "./img/hyundai/GETZ 2010.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "Hyundai"
-        },
-        "precio":6900,
-        "descripcion":"5P 1.4",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/TBA 7331/TBA 7331.html"
-    },
 
     {
         "id": "renault",
@@ -154,19 +155,6 @@
         "urlDestino": "./vehiculos individuales/GSL 3891/GSL 3891.html"
     },
 
-    {
-        "id": "hyundai",
-        "titulo": "HYUNDAI i10 2013",
-        "imagen": "./img/hyundai/I10 20133.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":7900,
-        "descripcion":"STD TM 1.1. 5P 4X2",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCE 2534/PCE 2534.html"
-    },
 
     {
         "id": "chevrolet",
@@ -256,34 +244,6 @@
 
     {
           "id": "chevrolet",
-        "titulo": "CHEVROLET AVEO FAMILY 2017",
-        "imagen": "./img/chevrolet/FAMILY 2017.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":9900,
-        "descripcion":"STD 1.5 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCT 8478/PCT 8478.html"
-    },
-
-    {
-          "id": "chery",
-        "titulo": "SWM G01 2023",
-        "imagen": "./img/chery/SWM 2023.jpeg",
-        "categoria": {
-            "nombre": "Chery",
-            "id": "chery"
-        },
-        "precio":13900,
-        "descripcion":"AC 1.5 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PDY 1688/PDY 1688.html"
-    },
-
-    {
-          "id": "chevrolet",
         "titulo": "CHEVROLET ZAFIRA 2002",
         "imagen": "./img/chevrolet/ZAFIRA 2002.jpeg",
         "categoria": {
@@ -327,21 +287,6 @@
         "urlDestino": "./vehiculos individuales/PCO 4800/PCO 4800.html"
     },
 
-    
-
-    {
-        "id": "chery",
-        "titulo": "SOUEAST DX7 2017",
-        "imagen": "./img/chery/SOUEAST 2017.jpeg",
-        "categoria": {
-            "nombre": "Chery",
-            "id": "chery"
-        },
-        "precio":10900,
-        "descripcion":"AC 1.5 5P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GSU 4929/GSU 4929.html"
-    },
 
     {
         "id": "volkswagen",
@@ -355,20 +300,6 @@
         "descripcion":"POWER 1.8 5W10F4",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBA 2923/PBA 2923.html"
-    },
-
-    {
-        "id": "hyundai",
-        "titulo": "HYUNDAI ACCENT 2001",
-        "imagen": "./img/hyundai/ACCENT 2001.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "hyundai"
-        },
-        "precio":4500,
-        "descripcion":"TM 4X2 4P 1.5",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PZW 0122/PZW 0122.html"
     },
 
     
@@ -463,20 +394,6 @@
         "descripcion":"  LX AC 1.6 5P 4X2 TM",
         "ubicacion": "Otavalo",
         "urlDestino": "./vehiculos individuales/IBE 6634/IBE 6634.html"
-    },
-
-    {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET CORSA EVOLUTION 2005",
-        "imagen": "./img/chevrolet/CORSA SEDAN 2005.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "Chevrolet"
-        },
-        "precio":6500,
-        "descripcion":" 4P 1.4 STD ACTIVO",
-        "ubicacion": "Otavalo",
-        "urlDestino": "./vehiculos individuales/AFF 0150/AFF 0150.html"
     },
 
     {
