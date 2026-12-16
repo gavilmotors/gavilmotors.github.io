@@ -1,6 +1,34 @@
 [
 
     {
+        "id": "kia",
+        "titulo": "KIA STONIC 2022",
+        "imagen": "./img/kia/STONIC 2022 1.jpeg",
+        "categoria": {
+            "nombre": "KIA",
+            "id": "KIA"
+        },
+        "precio":13900,
+        "descripcion":"LX AC 1.0 5P 4X2 TM HYBRID",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDT 4210/PDT 4210.html"
+    },
+
+    {
+        "id": "Chevrolet",
+        "titulo": "CHEVROLET CAVALIER 2019",
+        "imagen": "./img/chevrolet/CAVALIER 2019.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":10900,
+        "descripcion":"LT AC 1.5 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDK 8352/PDK 8352.html"
+    },
+
+    {
         "id": "Chevrolet",
         "titulo": "CHEVROLET SAIL 2012",
         "imagen": "./img/chevrolet/SAIL 20012.jpeg",
@@ -8,7 +36,7 @@
             "nombre": "chevrolet",
             "id": "Chevrolet"
         },
-        "precio":7900,
+        "precio":7500,
         "descripcion":"4P 1.4L 4X2 TM STD",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBY 8978/PBY 8978.html"
