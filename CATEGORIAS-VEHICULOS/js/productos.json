@@ -1,6 +1,48 @@
 [
 
     {
+        "id": "Fiat",
+        "titulo": "FIAT PALIO 2014",
+        "imagen": "./img/fiat/PALIO 2014.jpeg",
+        "categoria": {
+            "nombre": "fiat",
+            "id": "Fiat"
+        },
+        "precio":7200,
+        "descripcion":"ATTRACTIVE AC 1.4 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCL 9705/PCL 9705.html"
+    },
+
+    {
+        "id": "Chevrolet",
+        "titulo": "CHEVROLET SPARK 2013",
+        "imagen": "./img/chevrolet/SPARK 2013 1.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":6500,
+        "descripcion":"ACTIVO AC TM 1.0 5P 4X2",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCH 1263/PCH 1263.html"
+    },
+
+    {
+        "id": "volkswagen",
+        "titulo": "VOLKSWAGEN GOL 2005",
+        "imagen": "./img/volkswagen/GOL 2005.jpeg",
+        "categoria": {
+            "nombre": "volkswagen",
+            "id": "volkswagen"
+        },
+        "precio":4900,
+        "descripcion":"1.8 4P COMFORT",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GNX 0541/GNX 0541.html"
+    },
+
+    {
         "id": "kia",
         "titulo": "KIA STONIC 2022",
         "imagen": "./img/kia/STONIC 2022 1.jpeg",
