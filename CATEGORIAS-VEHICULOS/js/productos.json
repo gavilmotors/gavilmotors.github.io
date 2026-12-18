@@ -1,5 +1,20 @@
 [
 
+
+    {
+        "id": "skoda",
+        "titulo": "SKODA FABIA 2012",
+        "imagen": "./img/chery/skoda 2012.jpeg",
+        "categoria": {
+            "nombre": "skoda",
+            "id": "skoda"
+        },
+        "precio":5900,
+        "descripcion":"COMBI AMBIENTE GT",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCB 4030/PCB 4030.html"
+    },
+
     {
         "id": "suzuki",
         "titulo": "SUZUKI GRAND VITARA 2017",
