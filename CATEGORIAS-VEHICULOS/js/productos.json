@@ -1,6 +1,20 @@
 [
 
     {
+        "id": "suzuki",
+        "titulo": "SUZUKI GRAND VITARA 2017",
+        "imagen": "./img/suzuki/SZ 2017.jpeg",
+        "categoria": {
+            "nombre": "suzuki",
+            "id": "suzuki"
+        },
+        "precio":12500,
+        "descripcion":"AC 2.0 5P 4X2 TM",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/PCT 6192/PCT 6192.html"
+    },
+
+    {
         "id": "Fiat",
         "titulo": "FIAT PALIO 2014",
         "imagen": "./img/fiat/PALIO 2014.jpeg",
@@ -298,19 +312,7 @@
         "urlDestino": "./vehiculos individuales/PCF 4551/PCF 4551.html"
     },
 
-    {
-        "id": "mazda",
-        "titulo": "MAZDA BT50 2008",
-        "imagen": "./img/mazda/BT50 2008.jpeg",
-        "categoria": {
-            "nombre": "MAZDA",
-            "id": "mazda"
-        },
-        "precio":11500,
-        "descripcion":" 2.6 CD ACTION 4X4",
-         "ubicacion": "Otavalo",
-        "urlDestino": "./vehiculos individuales/HCM 0347/HCM 0347.html"
-    }, 
+    
 
     {
           "id": "chevrolet",
@@ -418,19 +420,7 @@
 
     
 
-    {
-        "id": "kia",
-        "titulo": "KIA SPORTAGE R 2017",
-        "imagen": "./img/kia/SPORTAGE R 2017 AT.jpeg",
-        "categoria": {
-            "nombre": "KIA",
-            "id": "KIA"
-        },
-        "precio":16900,
-        "descripcion":"GTI AC 2.0 5P 4X2 TA",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCY 7698/PCY 7698.html"
-    },
+    
 
     {
         "id": "chevrolet",
@@ -631,6 +621,20 @@
         "descripcion":"DUSTER 2.0",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBH 9875/PBH 9875.html"
+    },
+
+    {
+        "id": "kia",
+        "titulo": "KIA SPORTAGE R 2017",
+        "imagen": "./img/kia/SPORTAGE R 2017 AT.jpeg",
+        "categoria": {
+            "nombre": "KIA",
+            "id": "KIA"
+        },
+        "precio":16900,
+        "descripcion":"GTI AC 2.0 5P 4X2 TA",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCY 7698/PCY 7698.html"
     },
 
     {
