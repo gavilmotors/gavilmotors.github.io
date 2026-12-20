@@ -2,18 +2,48 @@
 
 
     {
-        "id": "skoda",
-        "titulo": "SKODA FABIA 2012",
-        "imagen": "./img/chery/skoda 2012.jpeg",
+        "id": "renault",
+        "titulo": "RENAULT LOGAN 2015",
+        "imagen": "./img/renault/LOGAN 2015.jpeg",
         "categoria": {
-            "nombre": "skoda",
-            "id": "skoda"
+            "nombre": "renault",
+            "id": "renault"
         },
-        "precio":5900,
-        "descripcion":"COMBI AMBIENTE GT",
+        "precio":7900,
+        "descripcion":"1.6 4P 4X2 TM",
         "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCB 4030/PCB 4030.html"
+        "urlDestino": "./vehiculos individuales/PCK 6133/PCK 6133.html"
     },
+
+    {
+        "id": "kia",
+        "titulo": "KIA RIO R 2014",
+        "imagen": "./img/kia/RIO R 2014.jpeg",
+        "categoria": {
+            "nombre": "kia",
+            "id": "kia"
+        },
+        "precio":10900,
+        "descripcion":"PE AC 1.4 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PAC 7838/PAC 7838.html"
+    },
+
+    {
+        "id": "renault",
+        "titulo": "RENAULT DUSTER 2022",
+        "imagen": "./img/renault/DUSTER 2022.jpeg",
+        "categoria": {
+            "nombre": "renault",
+            "id": "renault"
+        },
+        "precio":16900,
+        "descripcion":"INTENS AC 1.6 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDT 5907/PDT 5907.html"
+    },
+
+
 
     {
         "id": "suzuki",
@@ -57,19 +87,7 @@
         "urlDestino": "./vehiculos individuales/PCH 1263/PCH 1263.html"
     },
 
-    {
-        "id": "volkswagen",
-        "titulo": "VOLKSWAGEN GOL 2005",
-        "imagen": "./img/volkswagen/GOL 2005.jpeg",
-        "categoria": {
-            "nombre": "volkswagen",
-            "id": "volkswagen"
-        },
-        "precio":4900,
-        "descripcion":"1.8 4P COMFORT",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GNX 0541/GNX 0541.html"
-    },
+ 
 
     {
         "id": "kia",
@@ -85,19 +103,6 @@
         "urlDestino": "./vehiculos individuales/PDT 4210/PDT 4210.html"
     },
 
-    {
-        "id": "Chevrolet",
-        "titulo": "CHEVROLET CAVALIER 2019",
-        "imagen": "./img/chevrolet/CAVALIER 2019.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "Chevrolet"
-        },
-        "precio":10900,
-        "descripcion":"LT AC 1.5 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PDK 8352/PDK 8352.html"
-    },
 
     {
         "id": "Chevrolet",
@@ -226,33 +231,7 @@
         "urlDestino": "./vehiculos individuales/GRY 9821/GRY 9821.html"
     },
 
-    {
-        "id": "hyundai",
-        "titulo": "HYUNDAI EXCEL 1994",
-        "imagen": "./img/hyundai/EXCEL 1994.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "hyundai"
-        },
-        "precio":2900,
-        "descripcion":"1.5 TM LS",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PPS 0572/PPS 0572.html"
-    },
 
-    {
-        "id": "chevrolet",
-        "titulo": "CHEVROLET SPARK 2014",
-        "imagen": "./img/chevrolet/SPARK 20144.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":6900,
-        "descripcion":"AC 1.0 5P 4X2 TM.",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GSL 3891/GSL 3891.html"
-    },
 
 
     {
@@ -355,23 +334,6 @@
         "descripcion":"EVOLUTION 5P 1.8 A/C",
         "ubicacion": "Otavalo",
         "urlDestino": "./vehiculos individuales/LCC 0432/LCC 0432.html"
-    },
-
-    
-      
-
-    {
-          "id": "chevrolet",
-        "titulo": "CHEVROLET CRUZE 2015",
-        "imagen": "./img/chevrolet/CRUZE 2015.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "chevrolet"
-        },
-        "precio":9900,
-        "descripcion":"AC 1.8 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCO 4800/PCO 4800.html"
     },
 
 
