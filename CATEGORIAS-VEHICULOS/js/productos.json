@@ -1,19 +1,78 @@
 [
+ 
+    {
+        "id": "hyundai",
+        "titulo": "HYUNDAI SANTA FE 2005",
+        "imagen": "./img/hyundai/SANTA FE 2005.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "Hyundai"
+        },
+        "precio":5990,
+        "descripcion":" 2.4 2WD T/A",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PLO 0290/PLO 0290.html"
+    },
+
+    
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET AVEO ACTIVO 2012",
+        "imagen": "./img/chevrolet/ACTIVO 2012 I.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "chevrolet"
+        },
+        "precio":7900,
+        "descripcion":"ACTIVO 1.6L 4P AC",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/IBA 9919/IBA 9919.html"
+    },
+
+    {
+        "id": "chery",
+        "titulo": "SOUEAST DX3 2019",
+        "imagen": "./img/chery/SOUEAST 2019.jpeg",
+        "categoria": {
+            "nombre": "chery",
+            "id": "chery"
+        },
+        "precio":10900,
+        "descripcion":"AC 1.5 5P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PDF 9542/PDF 9542.html"
+    },
+
+    {
+        "id": "hyundai",
+        "titulo": "HYUNDAI SANTA FE 2009",
+        "imagen": "./img/hyundai/SANTA FE 2009.jpeg",
+        "categoria": {
+            "nombre": "hyundai",
+            "id": "hyundai"
+        },
+        "precio":9900,
+        "descripcion":"4X2 TM 5P",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PBL 5317/PBL 5317.html"
+    },
 
 
     {
-        "id": "renault",
-        "titulo": "RENAULT LOGAN 2015",
-        "imagen": "./img/renault/LOGAN 2015.jpeg",
+        "id": "kia",
+        "titulo": "KIA STYLUS 2013",
+        "imagen": "./img/kia/STYLUS 20133.jpeg",
         "categoria": {
-            "nombre": "renault",
-            "id": "renault"
+            "nombre": "kia",
+            "id": "kia"
         },
-        "precio":7900,
-        "descripcion":"1.6 4P 4X2 TM",
+        "precio":7200,
+        "descripcion":"LS AC",
         "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PCK 6133/PCK 6133.html"
+        "urlDestino": "./vehiculos individuales/PCK 1059/PCK 1059.html"
     },
+
+    
 
     {
         "id": "kia",
@@ -29,7 +88,7 @@
         "urlDestino": "./vehiculos individuales/PAC 7838/PAC 7838.html"
     },
 
-    {
+    {   
         "id": "renault",
         "titulo": "RENAULT DUSTER 2022",
         "imagen": "./img/renault/DUSTER 2022.jpeg",
@@ -45,19 +104,7 @@
 
 
 
-    {
-        "id": "suzuki",
-        "titulo": "SUZUKI GRAND VITARA 2017",
-        "imagen": "./img/suzuki/SZ 2017.jpeg",
-        "categoria": {
-            "nombre": "suzuki",
-            "id": "suzuki"
-        },
-        "precio":12500,
-        "descripcion":"AC 2.0 5P 4X2 TM",
-        "ubicacion": "Otavalo",
-        "urlDestino": "./vehiculos individuales/PCT 6192/PCT 6192.html"
-    },
+   
 
     {
         "id": "Fiat",
@@ -161,19 +208,7 @@
     },
 
 
-    {
-        "id": "renault",
-        "titulo": "RENAULT LOGAN 2009",
-        "imagen": "./img/renault/LOGAN 2009 H.jpeg",
-        "categoria": {
-            "nombre": "Renault",
-            "id": "Renault"
-        },
-        "precio":5900,
-        "descripcion":"1.6 M/T",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/HBZ 0884/HBZ 0884.html"
-    },
+   
 
     {
         "id": "kia",
@@ -465,19 +500,7 @@
 
     
 
-    {
-        "id": "ford",
-        "titulo": "FORD ESCAPE",
-        "imagen": "./img/ford/FORD ESCAPE 2009.jpeg",
-        "categoria": {
-            "nombre": "Ford",
-            "id": "Ford"
-        },
-        "precio":8900,
-        "descripcion":"XLS 4X4",
-         "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PBM 1849/PBM 1849.html"
-    }, 
+   
 
     {
         "id": "chevrolet",
@@ -495,19 +518,7 @@
 
 
 
-{
-        "id": "chevrolet",
-        "titulo": "CHEVROLET SAIL 2017",
-        "imagen": "./img/chevrolet/SAIL 2017 G.jpeg",
-        "categoria": {
-            "nombre": "chevrolet",
-            "id": "Chevrolet"
-        },
-        "precio":7900,
-        "descripcion":"AC 1.4 4P 4X2 TM",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/GSU 2578/GSU 2578.html"
-    },
+
 
    
 
@@ -598,6 +609,76 @@
         "descripcion":"DUSTER 2.0",
         "ubicacion": "Quito",
         "urlDestino": "./vehiculos individuales/PBH 9875/PBH 9875.html"
+    },
+
+    {
+        "id": "chevrolet",
+        "titulo": "CHEVROLET SAIL 2017",
+        "imagen": "./img/chevrolet/SAIL 2017 G.jpeg",
+        "categoria": {
+            "nombre": "chevrolet",
+            "id": "Chevrolet"
+        },
+        "precio":7900,
+        "descripcion":"AC 1.4 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/GSU 2578/GSU 2578.html"
+    },
+
+     {
+        "id": "ford",
+        "titulo": "FORD ESCAPE",
+        "imagen": "./img/ford/FORD ESCAPE 2009.jpeg",
+        "categoria": {
+            "nombre": "Ford",
+            "id": "Ford"
+        },
+        "precio":8900,
+        "descripcion":"XLS 4X4",
+         "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PBM 1849/PBM 1849.html"
+    }, 
+
+     {
+        "id": "renault",
+        "titulo": "RENAULT LOGAN 2009",
+        "imagen": "./img/renault/LOGAN 2009 H.jpeg",
+        "categoria": {
+            "nombre": "Renault",
+            "id": "Renault"
+        },
+        "precio":5900,
+        "descripcion":"1.6 M/T",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/HBZ 0884/HBZ 0884.html"
+    },
+
+     {
+        "id": "suzuki",
+        "titulo": "SUZUKI GRAND VITARA 2017",
+        "imagen": "./img/suzuki/SZ 2017.jpeg",
+        "categoria": {
+            "nombre": "suzuki",
+            "id": "suzuki"
+        },
+        "precio":12500,
+        "descripcion":"AC 2.0 5P 4X2 TM",
+        "ubicacion": "Otavalo",
+        "urlDestino": "./vehiculos individuales/PCT 6192/PCT 6192.html"
+    },
+
+    {
+        "id": "renault",
+        "titulo": "RENAULT LOGAN 2015",
+        "imagen": "./img/renault/LOGAN 2015.jpeg",
+        "categoria": {
+            "nombre": "renault",
+            "id": "renault"
+        },
+        "precio":7900,
+        "descripcion":"1.6 4P 4X2 TM",
+        "ubicacion": "Quito",
+        "urlDestino": "./vehiculos individuales/PCK 6133/PCK 6133.html"
     },
 
     {
@@ -1365,19 +1446,7 @@
         "urlDestino": "./vehiculos individuales/PBI 9800/PBI 9800.html"
     },
 
-    {
-        "id": "hyundai",
-        "titulo": "HYUNDAI SANTA FE 2005",
-        "imagen": "./img/hyundai/SANTA FE 2005.jpeg",
-        "categoria": {
-            "nombre": "hyundai",
-            "id": "Hyundai"
-        },
-        "precio":5990,
-        "descripcion":" 2.4 2WD T/A",
-        "ubicacion": "Quito",
-        "urlDestino": "./vehiculos individuales/PLO 0290/PLO 0290.html"
-    },
+    
 
       {
         "id": "toyota",
