@@ -34,7 +34,7 @@
         "titulo": "SOUEAST DX3 2019",
         "imagen": "./img/chery/SOUEAST 2019.jpeg",
         "categoria": {
-            "nombre": "chery",
+            "nombre": "soueast",
             "id": "chery"
         },
         "precio":10900,
